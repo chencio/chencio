@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-label="Play Contribution Quest">
+<style>@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-44px)}}@keyframes blink{50%{opacity:.3}}.hero{animation:hop 1.3s ease-in-out infinite}.coin{animation:blink 1.3s infinite}@media(prefers-reduced-motion:reduce){.hero,.coin{animation:none}}</style>
+<rect x="7" y="10" width="826" height="280" rx="28" fill="#c8cfbf"/><rect x="1" y="1" width="826" height="280" rx="28" fill="#dedfd3" stroke="#b9bfae"/>
+<rect x="28" y="24" width="770" height="213" rx="16" fill="#535e57"/><rect x="49" y="43" width="728" height="171" fill="#d4dfad"/>
+<g fill="#293e30" font-family="monospace"><text x="68" y="69" font-size="13">WORLD 01 / CONTRIBUTION QUEST</text><text x="755" y="68" font-size="10" text-anchor="end">POCKET / DEV</text>
+<text x="412" y="113" font-size="23" text-anchor="middle" font-weight="bold">PRESS START</text><text x="412" y="139" font-size="11" text-anchor="middle">CLICK TO PLAY · KEYBOARD + TOUCH</text>
+<rect x="49" y="199" width="728" height="15"/><g fill="#617d49"><rect x="190" y="178" width="26" height="21"/><rect x="276" y="161" width="25" height="38"/><rect x="540" y="174" width="28" height="25"/><rect x="644" y="156" width="25" height="43"/></g>
+<g class="coin" fill="#617d49"><ellipse cx="205" cy="148" rx="5" ry="8"/><ellipse cx="555" cy="146" rx="5" ry="8"/><ellipse cx="658" cy="128" rx="5" ry="8"/></g>
+<g class="hero"><path d="M130 173h12v5h4v7h-5v10h-6v-5h-5v5h-5v-13h5z"/></g>
+<text x="49" y="259" font-size="13" fill="#475e50">POCKET / DEV</text><text x="410" y="258" text-anchor="middle" font-size="10" fill="#6e7d65">A SMALL ADVENTURE, ONE STEP AT A TIME.</text><circle cx="728" cy="255" r="10" fill="#a37580"/><circle cx="761" cy="249" r="10" fill="#a37580"/></g></svg>
